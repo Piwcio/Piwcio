@@ -171,5 +171,6 @@ have private GitHub mirrors. A pipeline publishes this profile README to GitHub 
 | ✅ **CCST** Cisco Support Technician Networking · February 2024 | [Credly badge](https://www.credly.com/badges/fc4eb4f9-97ed-4030-99fa-c47b347344cf/public_url) |
 | 🎓 Google AI Skills of Tomorrow 3.0 · May 2026 | [Google Skills profile](https://www.skills.google/public_profiles/255b7eb5-37a4-4ed7-9411-f7421523eb5b?locale=en) |
 | 🎓 EC-Council EHE, NDE and Cybersecurity Attacks and Defense Strategies · May 2024 | [EC-Council certificate](https://codered.eccouncil.org/certificate/d47e65ea-7f8d-4862-b566-086dc633f284) |
-| ⏳ In progress | AZ-400, AZ-401, AI-300, SC-500 |
-| 🧭 On the roadmap | CKA, Terraform Associate |
+| 📅 Exam booked | AZ-400 |
+| ⏳ Preparing | AI-300, SC-500 |
+| 🧭 Planned | AZ-401, CKA, Terraform Associate |
