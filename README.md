@@ -57,7 +57,7 @@ Prometheus for metrics, VictoriaLogs for logs, Alloy for collection.
 
 I'm testing local models on an RTX 5080 with 16 GB of VRAM. Gemma 4 26B-A4B is my first pick for
 Terraform, Ansible and figuring out what broke. North Mini Code 1.0 gets a go at the same jobs.
-Mellum 4B for autocomplete in VS Code, Bielik 11B for notes and questions in Polish.
+Mellum 4B for autocomplete in VS Code, Bielik 11B for optional commands in Polish.
 
 For bigger changes or a second opinion on architecture, I ask Claude Opus or GPT Sol. The Grafana
 assistant still uses Claude or GPT. I'm trying a local model there too, so logs and metrics can
@@ -65,7 +65,8 @@ stay in the lab. I review the code in a PR before the pipeline runs.
 
 Still on the list. k3s, Argo CD, LangGraph with Qdrant and Neo4j for context. And talking to the
 lab through a Meta Quest 3. Whisper large-v3-turbo for speech to text, Granite 4.2 8B to turn
-that into a command. I'd confirm it in the headset before anything runs.
+that into a command. Bielik would first translate Polish commands into English. I'd confirm
+every command in the headset before anything runs.
 
 The [HomeLab page](https://piwowarpawel.com/homelab/) has the architecture. I wrote about
 [why I started over](https://piwowarpawel.com/articles/homelab-3-rebuild/) and
@@ -171,6 +172,25 @@ have private GitHub mirrors. A pipeline publishes this profile README to GitHub 
 | ✅ **CCST** Cisco Support Technician Networking · February 2024 | [Credly badge](https://www.credly.com/badges/fc4eb4f9-97ed-4030-99fa-c47b347344cf/public_url) |
 | 🎓 Google AI Skills of Tomorrow 3.0 · May 2026 | [Google Skills profile](https://www.skills.google/public_profiles/255b7eb5-37a4-4ed7-9411-f7421523eb5b?locale=en) |
 | 🎓 EC-Council EHE, NDE and Cybersecurity Attacks and Defense Strategies · May 2024 | [EC-Council certificate](https://codered.eccouncil.org/certificate/d47e65ea-7f8d-4862-b566-086dc633f284) |
-| 📅 Exam booked | AZ-400 |
-| ⏳ Preparing | AI-300, SC-500 |
-| 🧭 Planned | AZ-401, CKA, Terraform Associate |
+| 🎓 Sekurak Academy 2023/2024 · IT security training | |
+
+### Next on the roadmap
+
+From Azure administration and architecture to DevOps, AI operations and cloud security.
+
+| Exam | Certification | Status |
+|---|---|---|
+| [AZ-400](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400) | DevOps Engineer Expert | 📅 Exam booked · retires 1 February 2027 |
+| [AI-300](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300) | Machine Learning Operations Engineer Associate | ⏳ Next |
+| [SC-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500) | Cloud and AI Security Engineer Associate | 🧭 Planned |
+| [SC-100](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100) | Cybersecurity Architect Expert | 🧭 Planned · SC-500 meets the prerequisite |
+| [AZ-401](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401) | Agentic DevOps Engineer Expert | 🧭 Planned · exam in beta |
+| [AI-103](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103) | Azure AI Apps and Agents Developer Associate | 🧭 Planned |
+| [AI-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-500) | Multi-Agent AI Solutions Expert | 🧭 Planned · AI-103 credential required |
+
+| Beyond Azure | Levels | Status |
+|---|---|---|
+| Kubernetes · CNCF | CKA → CKS | 🧭 Planned |
+| Terraform · HashiCorp | Associate → Professional → Advanced | 🧭 Planned |
+
+<sub>Exam codes open the Microsoft Learn study guides. The same roadmap, with the badges, is on <a href="https://piwowarpawel.com/about/#credentials">piwowarpawel.com</a>.</sub>
