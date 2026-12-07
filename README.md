@@ -180,11 +180,10 @@ From Azure administration and architecture to DevOps, AI operations and cloud se
 
 | Exam | Certification | Status |
 |---|---|---|
-| [AZ-400](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400) | DevOps Engineer Expert | 📅 Exam booked · retires 1 February 2027 |
+| [AZ-401](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401) | Agentic DevOps Engineer Expert | 📅 Exam booked · exam in beta |
 | [AI-300](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300) | Machine Learning Operations Engineer Associate | ⏳ Next |
 | [SC-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500) | Cloud and AI Security Engineer Associate | 🧭 Planned |
 | [SC-100](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100) | Cybersecurity Architect Expert | 🧭 Planned · SC-500 meets the prerequisite |
-| [AZ-401](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401) | Agentic DevOps Engineer Expert | 🧭 Planned · exam in beta |
 | [AI-103](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103) | Azure AI Apps and Agents Developer Associate | 🧭 Planned |
 | [AI-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-500) | Multi-Agent AI Solutions Expert | 🧭 Planned · AI-103 credential required |
 
